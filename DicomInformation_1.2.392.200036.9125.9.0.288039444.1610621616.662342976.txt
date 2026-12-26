@@ -1,0 +1,123 @@
+ 0008 0008     Image Type                                             CS     DERIVED\PRIMARY\POST_PROCESSED\RT\\\\\150000 
+ 0008 0016     SOP Class UID                                          UI     1.2.840.10008.5.1.4.1.1.1 
+ 0008 0018     SOP Instance UID                                       UI     1.2.392.200036.9125.9.0.288039444.1610621616.662342976 
+ 0008 0020     Study Date                                             DA     20261204 
+ 0008 0021     Series Date                                            DA     20261204 
+ 0008 0022     Acquisition Date                                       DA     20261204 
+ 0008 0023     Content Date                                           DA     20261204 
+ 0008 0030     Study Time                                             TM     182637.000 
+ 0008 0031     Series Time                                            TM     182953.000 
+ 0008 0032     Acquisition Time                                       TM     182953.552 
+ 0008 0033     Content Time                                           TM     182954.396 
+ 0008 0050     Accession Number                                       SH     21993510 
+ 0008 0060     Modality                                               CS     CR 
+ 0008 0061     Modalities in Study                                    CS     CR 
+ 0008 0070     Manufacturer                                           LO     FUJIFILM Corporation 
+ 0008 0080     Institution Name                                       LO     URHCS AutoValidate 
+ 0008 0090     Referring Physician's Name                             PN     WALKER^CORTNIE^^^ 
+ 0008 1010     Station Name                                           SH     UREDXRAYDEVO2 
+ 0008 1030     Study Description                                      LO     CHEST 1 VW 
+ 0008 1110     Referenced Study Sequence                              SQ      
+	 ****Item                                                                  
+	 0008 1150     Referenced SOP Class UID                               UI     1.2.840.10008.3.1.2.3.1 
+	 0008 1155     Referenced SOP Instance UID                            UI     1.2.840.113837.2323819122.1795823143290.39542.32320 
+	 ****End Item                                                                  
+ ****End sq                                                                  
+ 0008 1120     Referenced Patient Sequence                            SQ      
+	 ****Item                                                                  
+	 0008 1150     Referenced SOP Class UID                               UI     1.2.840.10008.3.1.2.3.1 
+	 0008 1155     Referenced SOP Instance UID                            UI     1.2.124.113532.10.2.5.51.20040 
+	 ****End Item                                                                  
+ ****End sq                                                                  
+ 0008 2111     Derivation Description                                 ST     G1.2d#1.60+0.20,MCR0.8AM0.4 
+ 0008 3010     Irradiation Event UID                                  UI     1.2.392.200036.9125.16.176341223964141.65149813796.288495 
+ 0010 0010     Patient's Name                                         PN     BROWN^MADELINE^NICOLE^^ 
+ 0010 0020     Patient ID                                             LO     175066 
+ 0010 0021     Issuer of Patient ID                                   LO     UNITEDREGIONAL 
+ 0010 0024     Issuer of Patient ID Qualifiers Sequence               SQ      
+	 ****Item                                                                  
+	 0040 0032     Universal Entity ID                                    UT     UNITEDREGIONAL 
+	 0040 0033     Universal Entity ID Type                               CS     L 
+	 ****End Item                                                                  
+ ****End sq                                                                  
+ 0010 0030     Patient's Birth Date                                   DA     19970822 
+ 0010 0032     Patient's Birth Time                                   TM     000000.000 
+ 0010 0040     Patient's Sex                                          CS     F 
+ 0010 1000     Other Patient IDs                                      LO     637581825 
+ 0010 1010     Patient's Age                                          AS     029Y 
+ 0010 1040     Patient's Address                                      LO     1041 CHRISTIE LANE^^BURKBURNETT^TX^76354^US 
+ 0010 1080     Military Rank                                          LO     No 
+ 0010 2154     Patient's Telephone Numbers                            SH     (940)337-0506\(940)448-7858 
+ 0010 2160     Ethnic Group                                           SH     White 
+ 0010 4000     Patient Comments                                       LT     LOWER ABD PAIN 
+ 0018 0010     Contrast/Bolus Agent                                   LO      
+ 0018 0015     Body Part Examined                                     CS     CHEST 
+ 0018 0060     KVP                                                    DS     120 
+ 0018 1020     Software Version(s)                                    LO     DR-ID 300CL APL Software V16.3 
+ 0018 1150     Exposure Time                                          IS     4 
+ 0018 1151     X-Ray Tube Current                                     IS     568 
+ 0018 1152     Exposure                                               IS     2 
+ 0018 1153     Exposure in uAs                                        IS     2272 
+ 0018 1164     Imager Pixel Spacing                                   DS     0.15\0.15 
+ 0018 1400     Acquisition Device Processing Description              LO     CHEST PA 
+ 0018 1401     Acquisition Device Processing Code                     LO     0200 
+ 0018 1412     Target Exposure Index                                  DS     250 
+ 0018 1508     Positioner Type                                        CS     NONE 
+ 0018 5101     View Position                                          CS      
+ 0018 6000     Sensitivity                                            DS     382 
+ 0018 7006     Detector Description                                   LT     CsI02 
+ 0018 700A     Detector ID                                            SH     U130030 
+ 0018 8150     Exposure Time in uS                                    DS     4000 
+ 0018 8151     X-Ray Tube Current in uA                               DS     568000 
+ 0020 000D     Study Instance UID                                     UI     1.2.840.113837.1725043091.1795823151658.39543.40164 
+ 0020 000E     Series Instance UID                                    UI     1.2.392.200036.9125.3.176341223964141.65149813597.85321339 
+ 0020 0010     Study ID                                               SH     IMG1259 
+ 0020 0011     Series Number                                          IS     1001 
+ 0020 0013     Instance Number                                        IS     1001 
+ 0020 0020     Patient Orientation                                    CS      
+ 0020 0060     Laterality                                             CS      
+ 0020 1209     Number of Series Related Instances                     IS     1 
+ 0028 0002     Samples per Pixel                                      US     1 
+ 0028 0004     Photometric Interpretation                             CS     MONOCHROME1 
+ 0028 0010     Rows                                                   US     2445 
+ 0028 0011     Columns                                                US     2460 
+ 0028 0030     Pixel Spacing                                          DS     0.15\0.15 
+ 0028 0100     Bits Allocated                                         US     16 
+ 0028 0101     Bits Stored                                            US     14 
+ 0028 0102     High Bit                                               US     13 
+ 0028 0103     Pixel Representation                                   US     0 
+ 0028 1050     Window Center                                          DS     8192 
+ 0028 1051     Window Width                                           DS     9870 
+ 0028 1052     Rescale Intercept                                      DS     0 
+ 0028 1053     Rescale Slope                                          DS     1 
+ 0028 1054     Rescale Type                                           LO     US 
+ 0028 2110     Lossy Image Compression                                CS     00 
+ 0032 000C     Study Priority ID                                      CS     ASAP 
+ 0032 1032     Requesting Physician                                   PN     WALKER^CORTNIE^^^ 
+ 0032 1040     Study Arrival Date                                     DA     20261204 
+ 0032 1041     Study Arrival Time                                     TM     183749.000 
+ 0032 1050     Study Completion Date                                  DA     20261204 
+ 0032 1051     Study Completion Time                                  TM     193037.000 
+ 0038 0010     Admission ID                                           LO     34326164 
+ 0038 0300     Current Patient Location                               LO     UR ED^RAP03^RAP03^^URH 
+ 0040 0253     Performed Procedure Step ID                            SH     15qcsu8cn5 
+ 0040 0254     Performed Procedure Step Description                   LO     CHEST 1 VW 
+ 0040 0260     Performed Protocol Code Sequence                       SQ      
+	 ****Item                                                                  
+	 0008 0100     Code Value                                             SH     FCR0200-0003 
+	 0008 0102     Coding Scheme Designator                               SH     Fuji Standard 
+	 0008 0104     Code Meaning                                           LO     CHEST PA 
+	 ****End Item                                                                  
+ ****End sq                                                                  
+ 0040 0275     Request Attributes Sequence                            SQ      
+	 ****Item                                                                  
+	 0040 0009     Scheduled Procedure Step ID                            SH     15qcsu8cn5 
+	 0040 1001     Requested Procedure ID                                 SH     15qcsu8cn4 
+	 ****End Item                                                                  
+ ****End sq                                                                  
+ 2010 0010     Image Display Format                                   ST     STANDARD\1,1 
+ 2010 0030     Annotation Display Format ID                           CS     CR00 
+ 2010 0040     Film Orientation                                       CS     LANDSCAPE 
+ 2010 0100     Border Density                                         CS     BLACK 
+ 2010 0140     Trim                                                   CS     NO 
+ 7FE0 0010     Pixel Data                                             OW     Binary Data 
